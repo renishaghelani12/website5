@@ -1,0 +1,219 @@
+.box1{
+	height: 100px;
+	width: 100%;
+	/*background-color: yellow;*/
+}
+.box1-1{
+	height: 100px;
+	width: 40%;
+	/*background-color: silver;*/
+	float: left;
+}
+.box1-2{
+	height: 100px;
+	width: 20%;
+	/*background-color: red;*/
+	float: left;
+}
+.bt{
+	border: none;
+	background: transparent;
+	font-size: 14px;
+	margin-top: 30px;
+	margin-left: 30px
+}
+.img{
+	margin-left: 60px;
+	margin-top: 20px
+}
+.bt1{
+	border: none;
+	background: transparent;
+	font-size: 14px;
+	margin-top: 30px;
+	margin-left: 30px
+}
+.ml{
+	margin-left: 150px
+}
+.box2{
+	height: 700px;
+	width: 100%;
+	background-color: yellow;
+	background-image: url(img/bling1.jpg);
+	background-size: cover;
+	background-position: center;
+}
+.box2-1{
+	height: 450px;
+	width: 50%;
+	/*background-color: silver;*/
+	margin-top: 130px;
+	float: left;
+}
+.p{
+	margin-left: 50px;
+}
+.h3{
+	font-size: 75px;
+	margin-left: 50px;
+	margin-top: -0px
+}
+.p-1{
+	margin-left: 50px;
+	margin-top: -45px
+}
+.bt2{
+	height: 40px;
+	width: 140px;
+	margin-left: 50px
+}
+.bt2:hover{
+	background-color: black;
+	color: white
+}
+.box3{
+	height: 230px;
+	width: 100%;
+	margin-top: 20px
+	/*background-color: yellow*/
+}
+.box3-1{
+	height: 200px;
+	width: 25%;
+	/*background-color: silver;*/
+	float: left;
+}
+.bgr{
+	background-color: red
+}
+.bgg{
+	background-color: green
+}
+.box4{
+	height: 250px;
+	width: 100%;
+	/*background-color: yellow;*/
+	float: left;
+}
+.box4-1{
+	height: 200px;
+	width: 40%;
+	/*background-color: silver;*/
+	margin-left: 380px
+}
+.p1{
+	margin-left: 200px;
+	font-size: 20px
+}
+.p4{
+	margin-left: 240px;
+	font-size: 20px
+}
+.h2{
+	font-size: 37px;
+	margin-left: 130px;
+	margin-top: -0px
+}
+.hr{
+	width: 50px;
+	color:brown;
+}
+.box5{
+	height: 500px;
+	width: 100%;
+	/*background-color: yellow;*/
+	float: left;
+	margin-top: -60px
+}
+.box5-1{
+	height: 380px;
+	width: 100%;
+	/*background-color: silver;*/
+}
+.fl{
+	margin-left: 20px
+}
+.box5-2{
+	height: 120px;
+	width: 100%;
+	/*background-color: silver;*/
+}
+.box5-3{
+	height: 500px;
+	width: 22%;
+	/*background-color: gold;*/
+	float: left;
+	margin-left: 2%
+}
+.p2{
+	margin: 0px;
+	font-size: 20px;
+	margin-left: 35px;
+}
+.box6{
+	height: 800px;
+	width: 100%;
+	/*background-color: yellow;*/
+	float: left;
+}
+.box6-1{
+	height: 800px;
+	width: 60%;
+	/*background-color: silver;*/
+	float: left;
+}
+.box6-2{
+	height: 800px;
+	width: 40%;
+	/*background-color:gold;*/
+	float: left;
+	background-image: url(img/bling.jpg);
+	background-size: cover
+}
+.img1{
+	position: relative;
+	margin-left: -330px;
+	margin-top: 100px
+}
+.box7{
+	height: 300px;
+	width: 100%;
+	/*background-color: yellow;*/
+	float: left;
+	margin-top: 100px
+}
+.box8{
+	height: 300px;
+	width: 100%;
+	/*background-color: gold;*/
+	float: left;
+}
+.box8-1{
+	height: 300px;
+	width: 25%;
+	/*background-color: silver;*/
+	float: left;
+}
+.ml1{
+	margin-left: 30px
+}
+.box9{
+	height: 400px;
+	width: 100%;
+	background-color:#faf5f0;
+	float: left;
+	border-bottom: 1px solid silver; 
+}
+.box9-1{
+	height: 400px;
+	width: 25%;
+	/*background-color: silver;*/
+	float: left;
+}
+.box10{
+	height: 100px;
+	width: 100%;
+	background-color:#faf5f0;
+	float: left;
+}

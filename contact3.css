@@ -1,0 +1,145 @@
+.box1{
+	height: 100px;
+	width: 100%;
+	/*background-color: yellow;*/
+}
+.box1-1{
+	height: 100px;
+	width: 40%;
+	/*background-color: silver;*/
+	float: left;
+}
+.box1-2{
+	height: 100px;
+	width: 20%;
+	/*background-color: red;*/
+	float: left;
+}
+.bt{
+	border: none;
+	background: transparent;
+	font-size: 14px;
+	margin-top: 30px;
+	margin-left: 30px
+}
+.img{
+	margin-left: 60px;
+	margin-top: 20px
+}
+.bt1{
+	border: none;
+	background: transparent;
+	font-size: 14px;
+	margin-top: 30px;
+	margin-left: 30px
+}
+.ml{
+	margin-left: 150px
+}
+.box2{
+	height: 500px;
+	width: 100%;
+	background-color: gray;
+	background: url(img/about3.jpg);
+	background-size: cover;
+/*	background-color:#382f2f;*/
+}
+.box2-1{
+	height: 400px;
+	width: 30%;
+	background-color: gray;
+	margin-left: 480px;
+	background: transparent;
+    float: left;
+}
+.p1{
+	margin-top: 180px;
+	margin-left: 120px;
+	color: white;
+}
+.p2{
+	margin-top: 25px;
+	margin-left: 50px;
+	font-size: 60px;
+	color: white;
+}
+.box3{
+	height: 450px;
+	width: 100%;
+/*	background-color: black;*/
+	float: left;
+}
+.box3-1{
+	height: 450px;
+	width: 50%;
+/*	background-color: gray;*/
+	float: left;
+}
+.box3-2{
+	height: 450px;
+	width: 50%;
+/*	background-color: yellow;*/
+	float: left;
+}
+.ml-100{
+	margin-left: 100px;
+}
+.ml-50{
+	margin-left: 50px;
+}
+.mt-50{
+	margin-top: 50px;
+}
+.fs-18{
+	font-size: 18px;
+}
+.fs-22{
+	font-size: 22px;
+}
+.mt-100{
+	margin-top: 100px;
+}
+.bt2{
+	background: transparent;
+	border: none;
+}
+.box3-3{
+	height: 370px;
+	width: 70%;
+	background-color: rgb(250, 245, 240);
+	margin-top: -45px;
+}
+.bt3{
+	height:40px;
+	width:80px;
+	background-color: rgb(250, 245, 240);
+}
+.bt3:hover{
+	background-color: black;
+	color: white;
+}
+.icon{
+	color: black;
+}
+.icon:hover{
+	color: brown;
+}
+.box9{
+	height: 400px;
+	width: 100%;
+	background-color:#faf5f0;
+	float: left;
+	border-bottom: 1px solid silver; 
+}
+.box9-1{
+	height: 400px;
+	width: 25%;
+	/*background-color: silver;*/
+	float: left;
+}
+.box10{
+	height: 100px;
+	width: 100%;
+	background-color:#faf5f0;
+	float: left;
+}
